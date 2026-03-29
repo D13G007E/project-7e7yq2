@@ -1,2 +1,3 @@
-# project-7e7yq2
-Generated scaffold
+{
+  "files": {
+    "README.md": "# Project Repository\n\nThis repository scaffolds a new project with a Python backend (FastAPI), Next.js frontend, and PostgreSQL database. It's designed for local development using Docker Compose and provides a foundation for deployment on a VPS or similar container-orchestrated environment.\n\n## Project Structure\n\n- `backend/`: Contains the Python FastAPI application.\n- `frontend/`: Contains the Next.js application.\n- `.github/workflows/`: GitHub Actions for CI.\n\n## Getting Started\n\n### Prerequisites\n\n- Docker Desktop\n- Git\n\n### Setup\n\n1.  **Clone the repository
